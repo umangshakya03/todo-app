@@ -1,0 +1,20 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+.container {
+  width: 350px;
+  margin: auto;
+}
+.input-area,
+.filter-area {
+  margin-bottom: 10px;
+}
+.task-item {
+  list-style: none;
+  margin: 8px 0;
+}
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
